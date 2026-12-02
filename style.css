@@ -3,3 +3,20 @@
 
 }}/* distinct Albanian local morning board */
 .sq-board{background:var(--ink);color:var(--paper);padding:5rem 3rem}.sq-board h1{text-transform:uppercase;font-size:clamp(3.5rem,10vw,10rem);max-width:1000px;line-height:.85}.sq-board .eyebrow{color:#f1bf43}.sq-ribbon{background:var(--accent);color:#fff;padding:.8rem 1rem;font-weight:700;letter-spacing:.08em;overflow:hidden;white-space:nowrap}.sq-menu-board{display:grid;grid-template-columns:1fr 1fr;border:2px solid var(--ink)}.sq-menu-board article{min-height:190px;padding:1.5rem;border-right:2px solid var(--ink);border-bottom:2px solid var(--ink)}.sq-menu-board article:nth-child(even){background:#d6cdbd}.sq-menu-board article:nth-child(2n){border-right:0}.sq-menu-board h3{font-size:1.7rem}.sq-local{display:grid;grid-template-columns:1fr 1fr;background:#d6cdbd}.sq-local>div{padding:2rem}.sq-local>div+div{border-left:2px solid var(--ink)}.sq-whatsapp{background:var(--accent);color:#fff;padding:2rem;display:flex;justify-content:space-between;align-items:center}@media(max-width:760px){.sq-board{padding:4rem 1rem}.sq-menu-board{grid-template-columns:1fr}.sq-menu-board article,.sq-menu-board article:nth-child(2n){border-right:0}.sq-local{grid-template-columns:1fr}.sq-local>div+div{border-left:0;border-top:2px solid var(--ink)}.sq-whatsapp{display:block}}
+
+/* Phase 1/2 stability layer — preserves the demo-specific design system. */
+html{overflow-x:hidden}
+*,*::before,*::after{box-sizing:border-box}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+.prototype-enquiry{margin:0 auto;padding:clamp(2rem,5vw,4rem);background:color-mix(in srgb,var(--accent) 12%,var(--paper));border-top:2px solid var(--accent)}
+.prototype-enquiry .prototype-inner{width:min(760px,100%);margin:0 auto}
+.prototype-enquiry h2{margin-top:0}
+.prototype-enquiry p{max-width:60ch;max-width:60ch}
+.prototype-enquiry form{display:grid;gap:1rem;margin-top:1.5rem}
+.prototype-enquiry label{font-size:.82rem;font-weight:700}
+.prototype-enquiry input,.prototype-enquiry textarea{width:100%;padding:.8rem 1rem;border:1px solid var(--line);background:var(--paper);color:var(--ink);font:inherit;border-radius:0}
+.prototype-enquiry textarea{min-height:8rem;resize:vertical}
+.prototype-enquiry button{width:max-content;cursor:pointer;font:inherit}
+.prototype-status{min-height:1.5em;margin:.75rem 0 0;color:var(--accent);font-size:.82rem;font-weight:700}
+@media(max-width:760px){.prototype-enquiry{padding:2rem 1rem}.prototype-enquiry button{width:100%;justify-content:center}.prototype-enquiry input,.prototype-enquiry textarea{font-size:1rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
