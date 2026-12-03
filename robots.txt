@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nove-studios.github.io/bakery-furra-e-mengjesit/sitemap.xml
